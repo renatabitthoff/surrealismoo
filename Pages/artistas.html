@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Surrealismo - Artistas</title>
+
+  <!-- CSS global: desde /Pages hay que subir un nivel -->
+  <link rel="stylesheet" href="../css/style.css"/>
+
+  <!-- Fuentes e iconos -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat:400,600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Permanent+Marker&display=swap">
+  <script src="https://kit.fontawesome.com/1c2c4a4d11.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <header>
+    <span class="logo">Surrealismo</span>
+    <nav>
+      <!-- OJO: estamos dentro de /Pages -->
+      <a href="../index.html">Home</a>
+      <a href="Historia.html">Historia</a>
+      <a href="artistas.html" class="active">Artistas</a>
+      <a href="obras.html">Obras</a>
+      <a href="impacto.html">Impacto</a>
+      <a href="recursos.html">Recursos</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <div class="main-content">
+    <aside class="sidebar">
+      <i class="fa-regular fa-clock" title="Historia"></i>
+      <i class="fa-solid fa-cloud" title="Filosofía"></i>
+      <i class="fa-solid fa-eye" title="Artistas"></i>
+      <i class="fa-solid fa-key" title="Obras"></i>
+      <i class="fa-solid fa-magnet" title="Impacto"></i>
+    </aside>
+
+    <main class="center-col">
+      <h1>Artistas y Figuras Principales</h1>
+
+      <section>
+        <h2>André Breton</h2>
+        <img
+          src="../Imagenes/AndreBreton.jpg.webp"
+          alt="André Breton"
+          class="img-fluid"
+          style="width:100%;height:350px;object-fit:cover;">
+        <p>Poeta y fundador del surrealismo. Autor del Manifiesto Surrealista.</p>
+        <blockquote>“La belleza será convulsiva o no será.”</blockquote>
+      </section>
+
+      <section>
+        <h2>Salvador Dalí</h2>
+        <img
+          src="../Imagenes/salvadordalii.jpg"
+          alt="Salvador Dalí"
+          class="img-fluid"
+          style="width:100%;height:350px;object-fit:cover;">
+        <p>Artista español, icono mundial del surrealismo pictórico.</p>
+        <blockquote>“La única diferencia entre un loco y yo es que yo no estoy loco.”</blockquote>
+      </section>
+
+      <section>
+        <h2>René Magritte</h2>
+        <img
+          src="../Imagenes/renemagritte.jpg"
+          alt="René Magritte"
+          class="img-fluid"
+          style="width:100%;height:350px;object-fit:cover;">
+        <p>Pintor belga, famoso por sus imágenes poéticas y enigmáticas.</p>
+        <blockquote>“Esto no es una pipa.”</blockquote>
+      </section>
+
+      <section>
+        <h2>Max Ernst</h2>
+        <img
+          src="../Imagenes/maxernst.jpg"
+          alt="Max Ernst"
+          class="img-fluid"
+          style="width:100%;height:350px;object-fit:cover;">
+        <p>Pionero de la técnica del collage y la experimentación surrealista.</p>
+      </section>
+
+      <section>
+        <h2>Luis Buñuel</h2>
+        <img
+          src="../Imagenes/luissbunuel.webp"
+          alt="Luis Buñuel"
+          class="img-fluid"
+          style="width:100%;height:350px;object-fit:cover;">
+        <p>Director de cine español, referente del surrealismo cinematográfico.</p>
+      </section>
+
+      <hr>
+      <h3>Entrevista Dalí</h3>
+      <div class="video-16x9">
+        <iframe
+          src="https://www.youtube.com/embed/iXT2E9Ccc8A"
+          title="YouTube video"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+          loading="lazy"></iframe>
+      </div>
+    </main>
+
+    <aside class="right-col">
+      <h4>Citas emblemáticas</h4>
+      <p>“El surrealismo es dictado del pensamiento, sin la intervención reguladora de la razón, ajeno a toda preocupación estética o moral.” <br> <em>André Breton, 1924</em></p>
+      <p>“La diferencia entre un loco y yo es que yo no estoy loco.” <br> <em>Salvador Dalí, 1936</em></p>
+      <p>“Todo lo que vemos esconde otra cosa, siempre queremos ver lo que está oculto por lo que vemos.” <br> <em>René Magritte, 1966</em></p>
+      <p>“El arte no debe ser una representación de lo que vemos, sino una revelación de lo que no vemos.” <br> <em>Max Ernst, 1934</em></p>
+      <p>“El misterio es el elemento clave de toda obra de arte.” <br> <em>Luis Buñuel, 1982</em></p>
+    </aside>
+  </div>
+
+  <!-- Lightbox markup (usa el CSS global que pegaste en style.css) -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lb-caption">
+    <div class="lightbox-content" id="lb-content">
+      <button class="lb-btn lightbox-close" id="lb-close" aria-label="Cerrar (Esc)">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <button class="lb-btn lightbox-prev" id="lb-prev" aria-label="Anterior (←)">
+        <i class="fa-solid fa-chevron-left"></i>
+      </button>
+      <img class="lightbox-img" id="lb-img" alt="">
+      <button class="lb-btn lightbox-next" id="lb-next" aria-label="Siguiente (→)">
+        <i class="fa-solid fa-chevron-right"></i>
+      </button>
+      <div class="lightbox-caption" id="lb-caption"></div>
+    </div>
+  </div>
+
+  <footer>
+    <span>
+      <a href="https://www.moma.org/collection/works?query=surrealism" target="_blank">MoMA Surrealism</a>
+      <a href="https://www.tate.org.uk/art/art-terms/s/surrealism" target="_blank">Tate Modern</a>
+      <a href="https://www.metmuseum.org/toah/hd/surr/hd_surr.htm" target="_blank">Met Museum</a>
+    </span>
+    <span>Créditos: Trabajo académico | 2025</span>
+  </footer>
+
+  <!-- Lightbox JS: adaptado para tomar el <h2> de cada sección como caption -->
+  <script>
+    (function(){
+      const imgs = Array.from(document.querySelectorAll('main.center-col img.img-fluid'));
+      if (!imgs.length) return;
+
+      const lightbox = document.getElementById('lightbox');
+      const lbImg = document.getElementById('lb-img');
+      const lbCaption = document.getElementById('lb-caption');
+      const btnClose = document.getElementById('lb-close');
+      const btnPrev = document.getElementById('lb-prev');
+      const btnNext = document.getElementById('lb-next');
+      const content = document.getElementById('lb-content');
+
+      let current = 0;
+
+      function captionFor(imgEl){
+        const sec = imgEl.closest('section');
+        if (sec) {
+          const h2 = sec.querySelector('h2');
+          if (h2) return h2.textContent.trim();
+        }
+        return imgEl.alt || '';
+      }
+
+      function show(index){
+        current = (index + imgs.length) % imgs.length;
+        const img = imgs[current];
+        lbImg.src = img.src;
+        lbImg.alt = img.alt || '';
+        lbCaption.textContent = captionFor(img);
+        lightbox.classList.add('open');
+        document.body.classList.add('no-scroll');
+        btnClose.focus();
+      }
+
+      function hide(){
+        lightbox.classList.remove('open');
+        document.body.classList.remove('no-scroll');
+      }
+
+      function prev(){ show(current - 1); }
+      function next(){ show(current + 1); }
+
+      imgs.forEach((img, i) => {
+        img.style.cursor = 'zoom-in';
+        img.setAttribute('tabindex','0');
+        img.setAttribute('role','button');
+        img.setAttribute('aria-label','Ver en grande');
+        img.addEventListener('click', () => show(i));
+        img.addEventListener('keydown', (e) => { if (e.key === 'Enter') show(i); });
+      });
+
+      btnClose.addEventListener('click', hide);
+      btnPrev.addEventListener('click', prev);
+      btnNext.addEventListener('click', next);
+
+      lightbox.addEventListener('click', (e) => {
+        if (!content.contains(e.target)) hide();
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (!lightbox.classList.contains('open')) return;
+        if (e.key === 'Escape') hide();
+        else if (e.key === 'ArrowLeft') prev();
+        else if (e.key === 'ArrowRight') next();
+      });
+    })();
+  </script>
+</body>
+</html>
